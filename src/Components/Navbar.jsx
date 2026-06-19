@@ -30,7 +30,7 @@ useEffect(()=>{
         <div className="container flex items-center justify-between border-none outline-none">
             <a className="text-xl font-bold text-primary flex items-center border-none outline-none" href="#hero">
                 <span className="relative z-10 border-none outline-none">
-                    <span className="text-glow border-none outline-none text-foreground">Shubham</span>Portfolio
+                    <span className="text-glow border-none outline-none text-foreground">Mradul&nbsp;</span>Portfolio
                 </span>
             </a>
             <div className="hidden md:flex space-x-8 border-none outline-none">
@@ -47,7 +47,7 @@ useEffect(()=>{
             <div className="container flex items-center justify-between border-none outline-none">
             <a className="text-xl font-bold text-primary flex items-center border-none outline-none" href="#hero">
                 <span className="relative z-10 border-none outline-none">
-                    <span className="text-glow border-none outline-none text-foreground">Shubham</span>Portfolio
+                    <span className="text-glow border-none outline-none text-foreground">Mradul&nbsp;</span>Portfolio
                 </span>
             </a>
             <div className=" flex flex-col space-y-8 text-xl ">

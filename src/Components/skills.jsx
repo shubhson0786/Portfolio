@@ -8,7 +8,7 @@ const skills=[
     {name:"MongoDB" ,level:95,category:"backend"},
     {name:"MySQL" ,level:96,category:"backend"},
     {name:"Git/Github" ,level:95,category:"tools"},
-    {name:"DSA(Python)" ,level:60,category:"tools"},
+    {name:"DSA(Java)" ,level:60,category:"tools"},
     {name:"Machine Learning" ,level:95,category:"tools"},
     {name:"VS CODE" ,level:95,category:"tools"},
 

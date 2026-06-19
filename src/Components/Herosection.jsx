@@ -6,12 +6,12 @@ export const Herosection=()=>{
         <div className="space-y-6 border-none outline-none">
             <h1 className="border-none outline-none text-4xl md:text-6xl font-bold traking-tight">
                 <span className="border-none outline-none  animate-fade-in ">Hi,I'm</span>
-                <span className="border-none outline-none text-primary  animate-fade-in-delay-1">{" "}Shubham</span>
-                <span className="border-none outline-none text-gradient ml-2 animate-fade-in-delay-2">{" "}Sonkar</span>
+                <span className="border-none outline-none text-primary  animate-fade-in-delay-1">{" "}Mradul</span>
+                <span className="border-none outline-none text-gradient ml-2 animate-fade-in-delay-2">{" "}Singh</span>
             </h1>
-            <p className=" p-4 ml-100 mr-100 text-lg md:text-xl border-none outline-none text-muted-foreground mx-2-2xl mx-auto opacity-animate-fade-in-delay-3">My name is Shubham Sonkar, a web developer
+            <p className=" p-4 ml-100 mr-100 text-lg md:text-xl border-none outline-none text-muted-foreground mx-2-2xl mx-auto opacity-animate-fade-in-delay-3">My name is Mradul Singh, a web developer
                  who has built projects like a portfolio website, an online bookstore,
-              a weather app, and a Simon Says game, 
+              a stock marketing app, and a Simon Says game, 
               showcasing practical development skills.
          </p>   
             <div className="p-4 animate-fade-in-delay-4 border-none outline-none"><a href="#project" className="border-none outline-none cosmic-button">View my Work</a></div>

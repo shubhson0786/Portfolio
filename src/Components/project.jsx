@@ -3,10 +3,10 @@ import { ArrowRight, ExternalLink,Github } from "lucide-react"
 const projects=[
     {
         id:1,
-        title:"Shubh'sPortfolio page",
-        Description:"A simple portfolio with HTML/CSS.That's my first project in my Web Development journey ",
-        image:"/projects/project1.png",
-        tags:["HTML CSS"],
+        title:"Stock market page",
+        Description:"Stock market page with HTML/CSS.That's my first project in my Web Development journey ",
+        image:"/projects/zerodha.png",
+        tags:["HTML CSS Javascript Backend"],
         githuburl:"#",
         demourl:"#"
     },
@@ -74,7 +74,7 @@ export const Project=()=>{
                 <a href="https://github.com/shubhson0786" className="border-none outline-none cosmic-button w-fit flex items-centermx-auto gap-2">Check my GitHub<ArrowRight size={16} className="border-none"/></a>
              </div>
               <div className="text-center mt-12 border-none outline-none">
-                <a href="https://www.linkedin.com/in/shubham-sonkar-son230132/" className="border-none outline-none cosmic-button w-fit flex items-centermx-auto gap-2">Check my Linkdin<ArrowRight size={16} className="border-none"/></a>
+                <a href="https://www.linkedin.com/in/mradul-singh-958987391" className="border-none outline-none cosmic-button w-fit flex items-centermx-auto gap-2">Check my Linkdin<ArrowRight size={16} className="border-none"/></a>
              </div>
             </div>
        </div>

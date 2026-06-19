@@ -6,9 +6,9 @@ export const Aboutme=()=>{
                 <span className="text-primary border-none outline-none">Me</span></h2>
                  <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center border-none outline-none ">
             <div className="space-y-6 border-none outline-none">
-                <h3 className="border-none outline-none">Passinate Web Developer and Tech Creater</h3>
-                <p className="text-muted-foreground border-none outline-none">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolorum esse totam rerum possimus magnam ea voluptate voluptatum asperiores voluptates modi.</p>
-                <p className="text-muted-foreground border-none outline-none">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Asperiores ullam natus at vel ut aliquam!</p>
+                <h3 className="border-none outline-none">Passionate Web Developer and Software Developer Engineer</h3>
+                <p className="text-muted-foreground border-none outline-none">I am a passionate web developer and tech creator with a strong foundation in both frontend and backend technologies.</p>
+                <p className="text-muted-foreground border-none outline-none">I love creating innovative solutions and bringing ideas to life through code.</p>
             <div className="border-none outline-none flex flex-col sm:flex-row gap-4 pt-4 justify-center">
                 <a href="#contact" className="cosmic-button">Get In Touch</a>
                  <a href="#contact" className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300">{" "}Download CV</a>
@@ -45,7 +45,7 @@ export const Aboutme=()=>{
                     </div>
                       <div
                     className="border-none outline-none text-left ">
-                        <h4 className="border-none outline-none font-semibold text-lg ml-2">Dsa(Python)</h4>
+                        <h4 className="border-none outline-none font-semibold text-lg ml-2">Dsa(Java)</h4>
                         <p className="border-none outline-none text-muted-foreground ml-2">Work on problems in Dsa with basic Algo </p>
                     </div>
                   </div>
